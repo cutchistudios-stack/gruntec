@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+# Entorno de revisión: cambiar al publicar y validar dominio/sitemap.

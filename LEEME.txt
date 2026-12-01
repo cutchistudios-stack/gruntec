@@ -1,0 +1,10 @@
+GRÜNTEC — Maqueta web V1
+
+1. Descomprima la carpeta completa. Abra index.html en su navegador.
+2. Todas las páginas HTML comparten assets/styles.css y assets/app.js.
+3. assets/search-data.js contiene el índice de búsqueda local editable.
+4. El logotipo proviene del manual de marca. Las imágenes WebP se recortaron de la maqueta visual aprobada y son provisionales; deben reemplazarse por fotografías oficiales. Los archivos foto-*.jpeg son referencias extraídas del manual.
+5. Los formularios son demostraciones: validan campos, no envían ni almacenan datos. El portal y los alcances acreditados requieren integración. No se muestran cifras, certificados ni credenciales ficticias.
+6. Lorem ipsum y avisos de contenido pendiente señalan material por entregar. Los artículos son ejemplos editoriales, no publicaciones reales.
+7. robots.txt bloquea indexación en el entorno de revisión. Antes de publicar, confirmar dominio, redirecciones, SEO y privacidad, y habilitar indexación.
+8. Se recomienda validar el diseño en los navegadores y dispositivos de destino y confirmar fotografías y contenidos con Grüntec.
